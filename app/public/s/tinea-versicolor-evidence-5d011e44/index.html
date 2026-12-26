@@ -1,0 +1,1914 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  <meta name="theme-color" content="#fbf8f2">
+  <title>Tinea versicolor: what the studies say</title>
+  <meta name="color-scheme" content="light dark">
+  <style>
+:root {
+  color-scheme: light;
+  --pine-950: #071a17;
+  --pine-900: #0e2a25;
+  --pine-800: #143731;
+  --pine-700: #1e4a42;
+  --pine-500: #3e7a6c;
+  --pine-300: #a3c2ba;
+  --pine-100: #e8f0ed;
+  --slate-900: #1c2328;
+  --slate-700: #3d4850;
+  --slate-500: #6f7c85;
+  --slate-300: #b4bdc2;
+  --slate-100: #e7ebed;
+  --wood-700: #6b4c33;
+  --wood-600: #8a6443;
+  --wood-100: #f2e9da;
+  --bone-000: #ffffff;
+  --bone-050: #fbf8f2;
+  --bone-100: #f5f0e6;
+  --bone-200: #eae3d3;
+  --river-700: #1f4d66;
+  --river-500: #3a7292;
+  --signal-flow: #3e7a6c;
+  --signal-caution: #b77a25;
+  --signal-stop: #a44a3a;
+  --console-bg: #050a07;
+  --console-raised: #0a1410;
+  --console-text: #e6f5ec;
+  --console-muted: #789287;
+  --console-accent: #89ffbf;
+  --console-line: rgba(137, 255, 191, 0.18);
+  --font-display: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+  --font-body: Geist, Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", "SFMono-Regular", Menlo, Consolas, monospace;
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --radius-sm: 0.4rem;
+  --radius-md: 0.75rem;
+  --radius-lg: 1rem;
+  --radius-pill: 999px;
+  --shadow-soft: 0 18px 45px -30px rgba(14, 42, 37, 0.65);
+  --duration-fast: 140ms;
+  --duration-base: 220ms;
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 320px;
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+a {
+  color: inherit;
+}
+
+:focus-visible {
+  outline: 3px solid var(--focus, var(--river-500));
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+.skip-link {
+  position: fixed;
+  z-index: 100;
+  top: var(--space-3);
+  left: var(--space-3);
+  transform: translateY(-180%);
+  padding: 0.75rem 1rem;
+  border-radius: var(--radius-sm);
+  background: var(--skip-bg, var(--pine-900));
+  color: var(--skip-fg, var(--bone-050));
+  font-weight: 700;
+  text-decoration: none;
+  transition: transform var(--duration-fast) var(--ease-out);
+}
+
+.skip-link:focus {
+  transform: translateY(0);
+}
+
+.wordmark {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.wordmark::before {
+  width: 0.7rem;
+  height: 0.7rem;
+  border: 1px solid currentColor;
+  border-radius: 50%;
+  box-shadow: inset 0 0 0 0.18rem currentColor;
+  content: "";
+}
+
+.meta-line {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 0.8rem;
+  align-items: center;
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  letter-spacing: 0.04em;
+}
+
+.pill {
+  display: inline-flex;
+  min-height: 1.75rem;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.25rem 0.65rem;
+  border: 1px solid currentColor;
+  border-radius: var(--radius-pill);
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  line-height: 1;
+}
+
+.pill::before {
+  width: 0.42rem;
+  height: 0.42rem;
+  border-radius: 50%;
+  background: currentColor;
+  content: "";
+}
+
+.button {
+  display: inline-flex;
+  min-height: 2.75rem;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.7rem 1rem;
+  border: 1px solid currentColor;
+  border-radius: var(--radius-pill);
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+  font-weight: 650;
+  text-decoration: none;
+  transition:
+    transform var(--duration-fast) var(--ease-out),
+    background var(--duration-fast) var(--ease-out);
+}
+
+.button:hover {
+  transform: translateY(-1px);
+}
+
+.button[aria-pressed="true"] {
+  background: currentColor;
+}
+
+.button[aria-pressed="true"] span {
+  color: var(--button-active-fg, var(--bone-050));
+}
+
+.card {
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius-lg);
+  background: var(--card-bg);
+  box-shadow: var(--card-shadow, none);
+}
+
+.eyebrow {
+  margin: 0 0 var(--space-3);
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 650;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.receipt-details summary {
+  min-height: 2.75rem;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.receipt-details pre {
+  max-width: 100%;
+  overflow: auto;
+  padding: var(--space-4);
+  border-radius: var(--radius-md);
+  font: 0.76rem/1.55 var(--font-mono);
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+[data-hidden="true"] {
+  display: none !important;
+}
+
+/* Console theme */
+
+.console {
+  min-height: 100vh;
+  color-scheme: dark;
+  background:
+    radial-gradient(circle at 85% -10%, rgba(137, 255, 191, 0.08), transparent 34rem),
+    var(--console-bg);
+  color: var(--console-text);
+  --focus: var(--console-accent);
+  --skip-bg: var(--console-accent);
+  --skip-fg: var(--console-bg);
+  --card-bg: rgba(10, 20, 16, 0.86);
+  --card-border: var(--console-line);
+}
+
+.console-shell {
+  width: min(100% - 2rem, 72rem);
+  margin-inline: auto;
+  padding: var(--space-6) 0 var(--space-16);
+}
+
+.console-header {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--space-4);
+  align-items: center;
+  padding-bottom: var(--space-5);
+  border-bottom: 1px solid var(--console-line);
+}
+
+.console-route {
+  color: var(--console-muted);
+  font: 0.74rem var(--font-mono);
+}
+
+.console-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: var(--space-8);
+  align-items: end;
+  padding: clamp(3rem, 8vw, 6.5rem) 0 var(--space-10);
+}
+
+.console-hero h1 {
+  max-width: 12ch;
+  margin: 0;
+  font: 400 clamp(3.1rem, 8vw, 6.3rem) / 0.92 var(--font-display);
+  letter-spacing: -0.035em;
+}
+
+.console-hero p {
+  max-width: 31rem;
+  margin: var(--space-5) 0 0;
+  color: var(--console-muted);
+  font-size: 1.02rem;
+  line-height: 1.65;
+}
+
+.console-status {
+  display: grid;
+  gap: 0.45rem;
+  justify-items: end;
+  color: var(--console-accent);
+}
+
+.console-status strong {
+  font: 500 2.2rem var(--font-mono);
+}
+
+.install-card {
+  margin: var(--space-5) 0 0;
+  padding: var(--space-5);
+  border-color: rgba(137, 255, 191, 0.28);
+  background: linear-gradient(135deg, rgba(19, 42, 31, 0.94), rgba(8, 18, 14, 0.94));
+}
+
+.install-card summary {
+  display: flex;
+  min-height: 2.75rem;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+  color: var(--console-text);
+  cursor: pointer;
+  font-weight: 720;
+  list-style: none;
+}
+
+.install-card summary::-webkit-details-marker {
+  display: none;
+}
+
+.install-card summary::after {
+  color: var(--console-accent);
+  content: "+";
+  font: 1.1rem var(--font-mono);
+}
+
+.install-card[open] summary::after {
+  content: "−";
+}
+
+.install-card summary .pill {
+  margin-left: auto;
+  color: var(--console-accent);
+}
+
+.install-card__steps {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-3);
+  margin-top: var(--space-4);
+}
+
+.install-card__steps p {
+  display: grid;
+  gap: 0.35rem;
+  margin: 0;
+  padding: var(--space-4);
+  border: 1px solid var(--console-line);
+  border-radius: var(--radius-md);
+  color: var(--console-muted);
+  font-size: 0.86rem;
+  line-height: 1.5;
+}
+
+.install-card__steps strong {
+  color: var(--console-text);
+}
+
+.install-card__note {
+  margin: var(--space-3) 0 0;
+  color: var(--console-muted);
+  font: 0.69rem/1.5 var(--font-mono);
+}
+
+.filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  margin-bottom: var(--space-5);
+}
+
+.filter-bar .button {
+  border-color: var(--console-line);
+  color: var(--console-muted);
+}
+
+.filter-bar .button[aria-pressed="true"] {
+  background: var(--console-accent);
+  color: var(--console-bg);
+}
+
+.filter-bar .button[aria-pressed="true"] span {
+  color: var(--console-bg);
+}
+
+.action-queue {
+  margin-bottom: var(--space-8);
+  padding: var(--space-6);
+  border: 1px solid rgba(137, 255, 191, 0.3);
+  border-radius: var(--radius-lg);
+  background: rgba(8, 22, 15, 0.92);
+}
+
+.action-queue__header {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--space-4);
+  align-items: end;
+  margin-bottom: var(--space-5);
+}
+
+.action-queue__header .eyebrow {
+  color: var(--console-accent);
+}
+
+.action-queue__header h2 {
+  margin: 0;
+  font: 400 clamp(1.9rem, 4vw, 3rem) / 1 var(--font-display);
+}
+
+.action-queue__hint {
+  margin: var(--space-2) 0 0;
+  color: var(--console-muted);
+  font: 0.72rem/1.4 var(--font-mono);
+}
+
+.action-queue__header .pill {
+  color: var(--console-accent);
+}
+
+.action-queue__list {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-3);
+}
+
+.action-card {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  padding: var(--space-5);
+}
+
+.action-card[data-action-state="succeeded"],
+.action-card[data-action-state="deferred"],
+.action-card[data-action-state="declined"],
+.action-card[data-action-state="undone"] {
+  border-color: rgba(137, 255, 191, 0.45);
+}
+
+.action-card__title {
+  margin: 0;
+  font-size: 1.02rem;
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+}
+
+.action-card__summary {
+  margin: var(--space-2) 0 0;
+  color: var(--console-muted);
+  font-size: 0.86rem;
+  line-height: 1.5;
+}
+
+.action-card__meta {
+  display: grid;
+  gap: 0.3rem;
+  margin: var(--space-4) 0;
+  color: var(--console-muted);
+  font: 0.67rem/1.45 var(--font-mono);
+}
+
+.action-card__target {
+  color: var(--console-text);
+}
+
+.action-card__risk {
+  text-transform: capitalize;
+}
+
+.action-card__controls {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-2);
+  margin-top: auto;
+}
+
+.action-card__controls .button {
+  min-width: 0;
+  min-height: 2.9rem;
+  padding: 0.65rem 0.45rem;
+  border-color: var(--console-line);
+  color: var(--console-text);
+  font-size: 0.78rem;
+}
+
+.action-card__controls .button[data-action-decision="do_it"] {
+  background: var(--console-accent);
+  color: var(--console-bg);
+}
+
+.action-card__controls .action-card__undo {
+  grid-column: 1 / -1;
+  background: transparent;
+  color: var(--console-muted);
+}
+
+.action-card__controls .button:disabled {
+  cursor: wait;
+  opacity: 0.45;
+  transform: none;
+}
+
+.action-card__status {
+  min-height: 2.4em;
+  margin: var(--space-3) 0 0;
+  color: var(--console-muted);
+  font: 0.68rem/1.45 var(--font-mono);
+}
+
+.river {
+  display: grid;
+  gap: var(--space-3);
+}
+
+.river-item {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  gap: var(--space-5);
+  align-items: center;
+  padding: var(--space-5);
+  color: var(--console-text);
+  text-decoration: none;
+}
+
+.river-item:hover {
+  border-color: rgba(137, 255, 191, 0.42);
+  background: rgba(15, 31, 24, 0.9);
+}
+
+.river-marker {
+  width: 0.6rem;
+  height: 0.6rem;
+  border-radius: 50%;
+  background: var(--console-accent);
+  box-shadow: 0 0 0 0.35rem rgba(137, 255, 191, 0.08);
+}
+
+.river-copy {
+  min-width: 0;
+}
+
+.river-copy h2 {
+  margin: 0;
+  font-size: 1rem;
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+}
+
+.river-copy p {
+  margin: 0.35rem 0 0;
+  color: var(--console-muted);
+  font-size: 0.88rem;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.river-meta {
+  display: grid;
+  gap: 0.35rem;
+  justify-items: end;
+  color: var(--console-muted);
+  font: 0.68rem var(--font-mono);
+}
+
+.console-empty {
+  padding: var(--space-8);
+  color: var(--console-muted);
+  text-align: center;
+}
+
+.console-footer {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--space-4);
+  margin-top: var(--space-10);
+  padding-top: var(--space-5);
+  border-top: 1px solid var(--console-line);
+  color: var(--console-muted);
+  font: 0.69rem/1.5 var(--font-mono);
+}
+
+/* Brief theme */
+
+.brief {
+  min-height: 100vh;
+  background:
+    linear-gradient(90deg, transparent 0 7%, var(--brief-rule) 7% calc(7% + 1px), transparent calc(7% + 1px)),
+    var(--brief-bg);
+  color: var(--brief-text);
+  --brief-bg: var(--bone-050);
+  --brief-text: var(--pine-900);
+  --brief-muted: var(--slate-700);
+  --brief-soft: var(--slate-500);
+  --brief-border: rgba(14, 42, 37, 0.14);
+  --brief-rule: rgba(14, 42, 37, 0.035);
+  --brief-lens: rgba(251, 248, 242, 0.9);
+  --status-critical: #86382d;
+  --status-caution: #745019;
+  --status-positive: #2c6558;
+  --status-change: #285d7a;
+  --focus: var(--river-500);
+  --card-bg: rgba(255, 255, 255, 0.76);
+  --card-border: var(--brief-border);
+  --card-shadow: var(--shadow-soft);
+  --button-active-fg: var(--bone-050);
+}
+
+.brief-shell {
+  width: min(100% - 2rem, 74rem);
+  margin-inline: auto;
+  padding-bottom: var(--space-16);
+}
+
+.brief-header {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--space-4);
+  align-items: center;
+  padding: var(--space-5) 0;
+  border-bottom: 1px solid var(--brief-border);
+}
+
+.brief-header a {
+  color: var(--brief-muted);
+  font: 0.76rem var(--font-mono);
+  text-decoration: none;
+}
+
+.brief-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.45fr) minmax(15rem, 0.55fr);
+  gap: clamp(2rem, 7vw, 6rem);
+  padding: clamp(3.5rem, 9vw, 7.5rem) 0 var(--space-12);
+  align-items: end;
+}
+
+.brief-hero h1 {
+  max-width: 11ch;
+  margin: 0;
+  font: 400 clamp(3.7rem, 9vw, 7.6rem) / 0.86 var(--font-display);
+  letter-spacing: -0.045em;
+  text-wrap: balance;
+}
+
+.brief-dek {
+  margin: var(--space-6) 0 0;
+  max-width: 39rem;
+  color: var(--brief-muted);
+  font-size: clamp(1.05rem, 2.2vw, 1.28rem);
+  line-height: 1.65;
+}
+
+.proof-stack {
+  display: grid;
+  gap: var(--space-3);
+}
+
+.proof-stat {
+  padding: var(--space-5);
+}
+
+.proof-stat strong {
+  display: block;
+  font: 400 2rem var(--font-display);
+}
+
+.proof-stat span {
+  display: block;
+  margin-top: 0.25rem;
+  color: var(--brief-soft);
+  font: 0.7rem var(--font-mono);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.lens-bar {
+  position: sticky;
+  z-index: 10;
+  top: var(--space-3);
+  display: flex;
+  /* fit-content alone takes the max-content width, so a bar with enough lenses
+     pushes the whole brief-grid past the phone viewport instead of wrapping.
+     Wrapping keeps every lens reachable without a scroll region, which would
+     need its own keyboard focus stop. */
+  flex-wrap: wrap;
+  width: fit-content;
+  max-width: 100%;
+  gap: var(--space-2);
+  margin: 0 0 var(--space-8);
+  padding: 0.4rem;
+  border: 1px solid var(--brief-border);
+  border-radius: var(--radius-pill);
+  background: var(--brief-lens);
+  backdrop-filter: blur(14px);
+}
+
+.lens-bar .button {
+  min-height: 2.5rem;
+  padding-inline: 0.9rem;
+  border-color: transparent;
+  color: var(--brief-muted);
+}
+
+.lens-bar .button[aria-pressed="true"] {
+  background: var(--pine-900);
+  color: var(--bone-050);
+}
+
+.brief-grid {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: var(--space-4);
+}
+
+.brief-section {
+  grid-column: span 7;
+  padding: clamp(1.4rem, 3vw, 2rem);
+}
+
+.brief-section:nth-child(even) {
+  grid-column: span 5;
+}
+
+.brief-section h2 {
+  margin: 0;
+  font: 400 clamp(1.8rem, 4vw, 2.7rem) / 1.04 var(--font-display);
+  letter-spacing: -0.025em;
+}
+
+.brief-section p {
+  margin: var(--space-4) 0 0;
+  color: var(--brief-muted);
+  line-height: 1.66;
+}
+
+/* Structured daily operations board */
+
+.brief[data-presentation-contract="daily-structured-v1"] .brief-grid {
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-5);
+}
+
+.brief[data-presentation-contract="daily-structured-v1"] .brief-section,
+.brief[data-presentation-contract="daily-structured-v1"] .brief-section:nth-child(even),
+.brief-section--wide,
+.brief-section[data-brief-span="wide"],
+.brief-section[data-brief-span="full"] {
+  grid-column: 1 / -1;
+}
+
+.brief-split {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-4);
+}
+
+[data-brief-priority-zone] {
+  display: grid;
+  gap: var(--space-5);
+}
+
+.status-strip,
+[data-brief-status-strip] {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1px;
+  overflow: hidden;
+  margin: 0 0 var(--space-5);
+  border: 1px solid var(--brief-border);
+  border-radius: var(--radius-md);
+  background: var(--brief-border);
+}
+
+.status-strip__item,
+[data-brief-status-strip] > * {
+  display: grid;
+  min-width: 0;
+  gap: 0.35rem;
+  align-content: center;
+  padding: 0.7rem 0.8rem;
+  background: var(--card-bg);
+}
+
+.status-strip__value {
+  overflow: hidden;
+  color: var(--brief-text);
+  font-size: 0.8rem;
+  font-weight: 700;
+  line-height: 1.25;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.status-chip {
+  --status-color: var(--brief-muted);
+  display: inline-flex;
+  width: fit-content;
+  min-height: 1.55rem;
+  align-items: center;
+  gap: 0.38rem;
+  padding: 0.24rem 0.55rem;
+  border: 1px solid color-mix(in srgb, var(--status-color) 42%, transparent);
+  border-radius: var(--radius-pill);
+  background: color-mix(in srgb, var(--status-color) 11%, transparent);
+  color: var(--status-color);
+  font: 700 0.64rem/1 var(--font-mono);
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.status-chip::before {
+  width: 0.42rem;
+  height: 0.42rem;
+  flex: 0 0 auto;
+  border-radius: 50%;
+  background: currentColor;
+  content: "";
+}
+
+.status-chip[data-status="now"],
+.status-chip[data-status="act"],
+.status-chip[data-status="gap"],
+.status-chip[data-status="conflict"],
+.status-chip[data-status="degraded"] {
+  --status-color: var(--status-critical);
+}
+
+.status-chip[data-status="decide"],
+.status-chip[data-status="watch"],
+.status-chip[data-status="prepare"] {
+  --status-color: var(--status-caution);
+}
+
+.status-chip[data-status="resolved"],
+.status-chip[data-status="clear"],
+.status-chip[data-status="fit"] {
+  --status-color: var(--status-positive);
+}
+
+.status-chip[data-status="changed"] {
+  --status-color: var(--status-change);
+}
+
+.status-chip[data-status="routine"],
+.status-chip[data-status="parked"] {
+  --status-color: var(--brief-soft);
+}
+
+.brief-table-wrap {
+  max-width: 100%;
+  overflow-x: auto;
+  margin-top: var(--space-5);
+  border: 1px solid var(--brief-border);
+  border-radius: var(--radius-md);
+  background: var(--card-bg);
+  -webkit-overflow-scrolling: touch;
+}
+
+:is(.brief-table, .brief[data-presentation-contract="daily-structured-v1"] table) {
+  width: 100%;
+  margin-top: var(--space-5);
+  border-collapse: collapse;
+  color: var(--brief-text);
+  font-size: 0.82rem;
+}
+
+.brief-table-wrap > table {
+  margin-top: 0;
+}
+
+:is(.brief-table, .brief[data-presentation-contract="daily-structured-v1"] table) caption {
+  padding: 0.8rem 0.9rem;
+  border-bottom: 1px solid var(--brief-border);
+  color: var(--brief-muted);
+  font: 650 0.69rem/1.35 var(--font-mono);
+  letter-spacing: 0.06em;
+  text-align: left;
+  text-transform: uppercase;
+}
+
+:is(.brief-table, .brief[data-presentation-contract="daily-structured-v1"] table) th,
+:is(.brief-table, .brief[data-presentation-contract="daily-structured-v1"] table) td {
+  padding: 0.72rem 0.9rem;
+  border-bottom: 1px solid var(--brief-border);
+  text-align: left;
+  vertical-align: top;
+}
+
+:is(.brief-table, .brief[data-presentation-contract="daily-structured-v1"] table) thead th {
+  color: var(--brief-soft);
+  font: 650 0.65rem/1.3 var(--font-mono);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+:is(.brief-table, .brief[data-presentation-contract="daily-structured-v1"] table) tbody th[scope="row"] {
+  width: 18%;
+  color: var(--brief-text);
+  font-weight: 750;
+}
+
+:is(.brief-table, .brief[data-presentation-contract="daily-structured-v1"] table) tbody tr:last-child > * {
+  border-bottom: 0;
+}
+
+:is(.brief-table, .brief[data-presentation-contract="daily-structured-v1"] table) time,
+[data-brief-agenda] time,
+[data-brief-calendar] time,
+[data-brief-timeline] time,
+[data-brief-horizon] time,
+[data-brief-resurface] time {
+  color: var(--brief-soft);
+  font: 650 0.69rem/1.35 var(--font-mono);
+  white-space: nowrap;
+}
+
+.brief-agenda,
+[data-brief-agenda],
+[data-brief-calendar],
+.decision-list,
+[data-brief-decision],
+.week-timeline,
+[data-brief-timeline],
+.horizon-list,
+[data-brief-horizon],
+.resurface-list,
+[data-brief-resurface] {
+  margin: var(--space-5) 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+[data-brief-agenda] > [data-brief-row],
+[data-brief-calendar] > [data-brief-row] {
+  display: grid;
+  grid-template-columns: minmax(8.5rem, 0.72fr) auto minmax(14rem, 1.8fr) minmax(8rem, 0.65fr);
+  gap: var(--space-4);
+  align-items: start;
+  padding: 0.8rem 0;
+  border-top: 1px solid var(--brief-border);
+}
+
+[data-brief-decision] > [data-brief-row] {
+  display: grid;
+  grid-template-columns: auto minmax(9rem, 0.75fr) minmax(15rem, 1.6fr) auto;
+  gap: var(--space-4);
+  align-items: center;
+  padding: 0.85rem 0;
+  border-top: 1px solid var(--brief-border);
+}
+
+[data-brief-timeline] > [data-brief-row] {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(7rem, 0.5fr) auto minmax(0, 1.8fr);
+  gap: var(--space-4);
+  align-items: start;
+  padding: 0.8rem 0 0.8rem var(--space-5);
+  border-left: 1px solid var(--brief-border);
+}
+
+[data-brief-timeline] > [data-brief-row]::before {
+  position: absolute;
+  top: 1.08rem;
+  left: -0.27rem;
+  width: 0.5rem;
+  height: 0.5rem;
+  border: 2px solid var(--card-bg);
+  border-radius: 50%;
+  background: var(--signal-flow);
+  box-shadow: 0 0 0 1px var(--brief-border);
+  content: "";
+}
+
+[data-brief-horizon] > [data-brief-row],
+[data-brief-resurface] > [data-brief-row] {
+  display: grid;
+  grid-template-columns: minmax(7rem, 0.55fr) auto minmax(0, 1.7fr) minmax(7rem, 0.55fr);
+  gap: var(--space-4);
+  align-items: start;
+  padding: 0.8rem 0;
+  border-top: 1px solid var(--brief-border);
+}
+
+.judgment {
+  min-width: 0;
+  color: var(--brief-text);
+  font-size: 0.84rem;
+  font-weight: 650;
+  line-height: 1.42;
+  overflow-wrap: anywhere;
+}
+
+.brief-row__meta {
+  min-width: 0;
+  color: var(--brief-soft);
+  font: 0.68rem/1.4 var(--font-mono);
+  overflow-wrap: anywhere;
+}
+
+div[data-brief-empty] {
+  margin-top: var(--space-4);
+  padding: 0.75rem 0.85rem;
+  border: 1px dashed var(--brief-border);
+  border-radius: var(--radius-sm);
+  color: var(--brief-soft);
+  font: 0.72rem/1.4 var(--font-mono);
+}
+
+details.context-note {
+  margin-top: var(--space-4);
+  padding-top: var(--space-3);
+  border-top: 1px dashed var(--brief-border);
+  color: var(--brief-muted);
+}
+
+details.context-note summary {
+  min-height: 2.25rem;
+  cursor: pointer;
+  font: 700 0.7rem/2.25rem var(--font-mono);
+  letter-spacing: 0.04em;
+}
+
+details.context-note > p {
+  max-width: 72ch;
+  margin: 0 0 var(--space-3);
+  font-size: 0.8rem;
+  line-height: 1.52;
+}
+
+.action-line {
+  display: flex;
+  gap: var(--space-3);
+  align-items: flex-start;
+  margin-top: var(--space-5);
+  padding-top: var(--space-4);
+  border-top: 1px solid var(--brief-border);
+}
+
+.action-line::before {
+  flex: 0 0 auto;
+  width: 0.55rem;
+  height: 0.55rem;
+  margin-top: 0.37rem;
+  border-radius: 50%;
+  background: var(--signal-flow);
+  content: "";
+}
+
+.action-line strong {
+  display: block;
+  font-size: 0.9rem;
+}
+
+.action-line span {
+  display: block;
+  margin-top: 0.18rem;
+  color: var(--brief-soft);
+  font-size: 0.82rem;
+}
+
+.receipt-details {
+  margin-top: var(--space-10);
+  padding: var(--space-5);
+  border-top: 1px solid var(--brief-border);
+  border-bottom: 1px solid var(--brief-border);
+}
+
+.receipt-details pre {
+  background: var(--pine-950);
+  color: var(--pine-100);
+}
+
+.brief-footer {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--space-5);
+  margin-top: var(--space-10);
+  color: var(--brief-soft);
+  font: 0.7rem/1.55 var(--font-mono);
+}
+
+@media (prefers-color-scheme: dark) {
+  .brief {
+    color-scheme: dark;
+    --brief-bg: #07110e;
+    --brief-text: #e9f2ed;
+    --brief-muted: #b8c8c0;
+    --brief-soft: #82988e;
+    --brief-border: rgba(184, 210, 197, 0.18);
+    --brief-rule: rgba(137, 255, 191, 0.055);
+    --brief-lens: rgba(7, 17, 14, 0.9);
+    --status-critical: #ff9e8d;
+    --status-caution: #f0bf76;
+    --status-positive: #8ed6b7;
+    --status-change: #9bcfeb;
+    --card-bg: rgba(13, 29, 23, 0.82);
+    --card-border: var(--brief-border);
+    --card-shadow: 0 22px 55px -35px rgba(0, 0, 0, 0.95);
+    --focus: #86d9b2;
+    --button-active-fg: #0a1b15;
+  }
+
+  .brief .lens-bar .button[aria-pressed="true"] {
+    background: #c8e9d8;
+    color: #0a1b15;
+  }
+
+  .brief .receipt-details pre {
+    background: #030906;
+    color: #d9eee2;
+  }
+}
+
+@media (display-mode: standalone) {
+  [data-install-help] {
+    display: none !important;
+  }
+}
+
+@media (max-width: 760px) {
+  .console-shell,
+  .brief-shell {
+    width: min(100% - 1.25rem, 74rem);
+  }
+
+  .console-hero,
+  .brief-hero {
+    grid-template-columns: 1fr;
+  }
+
+  .console-status {
+    justify-items: start;
+  }
+
+  .console-hero h1 {
+    font-size: clamp(3.2rem, 17vw, 5.4rem);
+  }
+
+  .install-card__steps {
+    grid-template-columns: 1fr;
+  }
+
+  .river-item {
+    grid-template-columns: auto minmax(0, 1fr);
+    align-items: start;
+  }
+
+  .action-queue {
+    padding: var(--space-4);
+  }
+
+  .action-queue__header {
+    align-items: start;
+    flex-wrap: wrap;
+  }
+
+  .action-queue__list {
+    grid-template-columns: 1fr;
+  }
+
+  .river-meta {
+    grid-column: 2;
+    justify-items: start;
+  }
+
+  .console-footer,
+  .brief-footer {
+    flex-direction: column;
+  }
+
+  .brief-hero h1 {
+    font-size: clamp(4rem, 21vw, 6.3rem);
+  }
+
+  .proof-stack {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .proof-stat {
+    padding: var(--space-3);
+  }
+
+  .proof-stat strong {
+    font-size: 1.45rem;
+  }
+
+  .brief-grid {
+    /* minmax(0,...) not 1fr: a 1fr track carries min-width:auto, so a wide child
+       (a nowrap table cell, a long token) widens the track and scrolls the whole
+       page sideways instead of scrolling inside its own overflow container. */
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .brief-section,
+  .brief-section:nth-child(even) {
+    grid-column: 1;
+  }
+
+  .brief[data-presentation-contract="daily-structured-v1"] .brief-hero {
+    gap: var(--space-5);
+    padding: 2rem 0 var(--space-6);
+  }
+
+  .brief[data-presentation-contract="daily-structured-v1"] .brief-hero h1 {
+    font-size: clamp(3.25rem, 17vw, 5.2rem);
+  }
+
+  .brief[data-presentation-contract="daily-structured-v1"] .brief-dek {
+    margin-top: var(--space-4);
+    font-size: 1rem;
+    line-height: 1.48;
+  }
+
+  .brief[data-presentation-contract="daily-structured-v1"] .brief-section {
+    padding: var(--space-5);
+  }
+
+  .brief-split {
+    grid-template-columns: 1fr;
+  }
+
+  .status-strip,
+  [data-brief-status-strip] {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .brief-table-wrap {
+    overflow: visible;
+    border: 0;
+    background: transparent;
+  }
+
+  :is(.brief-table, .brief[data-presentation-contract="daily-structured-v1"] table),
+  :is(.brief-table, .brief[data-presentation-contract="daily-structured-v1"] table) caption,
+  :is(.brief-table, .brief[data-presentation-contract="daily-structured-v1"] table) tbody,
+  :is(.brief-table, .brief[data-presentation-contract="daily-structured-v1"] table) tr,
+  :is(.brief-table, .brief[data-presentation-contract="daily-structured-v1"] table) th,
+  :is(.brief-table, .brief[data-presentation-contract="daily-structured-v1"] table) td {
+    display: block;
+    width: 100%;
+  }
+
+  :is(.brief-table, .brief[data-presentation-contract="daily-structured-v1"] table) caption {
+    border: 1px solid var(--brief-border);
+    border-radius: var(--radius-sm) var(--radius-sm) 0 0;
+    background: var(--card-bg);
+  }
+
+  :is(.brief-table, .brief[data-presentation-contract="daily-structured-v1"] table) thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+
+  :is(.brief-table, .brief[data-presentation-contract="daily-structured-v1"] table) tbody {
+    display: grid;
+    gap: var(--space-3);
+    margin-top: var(--space-3);
+  }
+
+  :is(.brief-table, .brief[data-presentation-contract="daily-structured-v1"] table) tbody tr[data-brief-row] {
+    overflow: hidden;
+    border: 1px solid var(--brief-border);
+    border-radius: var(--radius-sm);
+    background: var(--card-bg);
+  }
+
+  :is(.brief-table, .brief[data-presentation-contract="daily-structured-v1"] table) tbody th[scope="row"] {
+    width: 100%;
+    background: color-mix(in srgb, var(--brief-text) 4%, transparent);
+  }
+
+  :is(.brief-table, .brief[data-presentation-contract="daily-structured-v1"] table) td {
+    display: grid;
+    grid-template-columns: minmax(6.5rem, 0.44fr) minmax(0, 1fr);
+    gap: var(--space-3);
+  }
+
+  :is(.brief-table, .brief[data-presentation-contract="daily-structured-v1"] table) td::before {
+    color: var(--brief-soft);
+    content: attr(data-label);
+    font: 650 0.62rem/1.4 var(--font-mono);
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+  }
+
+  [data-brief-agenda] > [data-brief-row],
+  [data-brief-calendar] > [data-brief-row],
+  [data-brief-decision] > [data-brief-row],
+  [data-brief-horizon] > [data-brief-row],
+  [data-brief-resurface] > [data-brief-row] {
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: var(--space-2) var(--space-3);
+  }
+
+  [data-brief-agenda] > [data-brief-row] .judgment,
+  [data-brief-calendar] > [data-brief-row] .judgment,
+  [data-brief-decision] > [data-brief-row] .judgment,
+  [data-brief-horizon] > [data-brief-row] .judgment,
+  [data-brief-resurface] > [data-brief-row] .judgment,
+  [data-brief-agenda] > [data-brief-row] .brief-row__meta,
+  [data-brief-calendar] > [data-brief-row] .brief-row__meta,
+  [data-brief-decision] > [data-brief-row] .brief-row__meta,
+  [data-brief-horizon] > [data-brief-row] .brief-row__meta,
+  [data-brief-resurface] > [data-brief-row] .brief-row__meta {
+    grid-column: 1 / -1;
+  }
+
+  [data-brief-timeline] > [data-brief-row] {
+    grid-template-columns: minmax(6.5rem, 0.7fr) auto;
+    gap: var(--space-2) var(--space-3);
+  }
+
+  [data-brief-timeline] > [data-brief-row] .judgment {
+    grid-column: 1 / -1;
+  }
+
+  .lens-bar {
+    top: var(--space-2);
+    width: 100%;
+  }
+
+  .lens-bar .button {
+    flex: 1;
+    min-width: 0;
+  }
+}
+
+@media (max-width: 430px) {
+  .brief-header .meta-line {
+    display: none;
+  }
+
+  .brief-hero {
+    padding-top: 3rem;
+  }
+
+  .proof-stack {
+    gap: var(--space-2);
+  }
+
+  .proof-stat span {
+    font-size: 0.58rem;
+  }
+}
+
+/* ---- console search (added 2026-07-23: make every artifact findable) ---- */
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+.console-search {
+  position: relative;
+  margin-bottom: var(--space-3);
+}
+.console-search__icon {
+  position: absolute;
+  left: 0.85rem;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--console-muted);
+  font-size: 1.05rem;
+  pointer-events: none;
+}
+.console .search-input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 0.7rem 0.9rem 0.7rem 2.35rem;
+  font: inherit;
+  color: var(--console-text);
+  background: var(--console-raised);
+  border: 1px solid var(--console-line);
+  border-radius: var(--radius-md);
+  appearance: none;
+  -webkit-appearance: none;
+}
+.console .search-input::placeholder {
+  color: var(--console-muted);
+}
+.console .search-input:focus-visible {
+  outline: 2px solid var(--console-accent);
+  outline-offset: 2px;
+  border-color: var(--console-accent);
+}
+.search-count {
+  margin-left: auto;
+  align-self: center;
+  color: var(--console-muted);
+  font-size: 0.82rem;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Brief board look (Nov 2026). The daily and weekly briefs share the week
+   page's palette and density: dark first, compact title, tight panels, the
+   same accent. Overrides only; markup, the daily-structured-v1 hooks and the
+   stacked phone tables above stay as they are. ".brief.brief" outranks the
+   contract-scoped phone rules above without !important. */
+
+.brief.brief {
+  color-scheme: dark;
+  --brief-bg: #050a07;
+  --brief-text: #e6f5ec;
+  --brief-muted: #b4c7bd;
+  --brief-soft: #92aa9f;
+  --brief-border: rgba(137, 255, 191, 0.13);
+  --brief-border-strong: rgba(137, 255, 191, 0.3);
+  --brief-rule: transparent;
+  --brief-lens: rgba(5, 10, 7, 0.88);
+  --brief-accent: #89ffbf;
+  --brief-accent-soft: rgba(137, 255, 191, 0.09);
+  --brief-panel-2: #101e18;
+  --status-critical: #ff9a86;
+  --status-caution: #f0c27e;
+  --status-positive: #89ffbf;
+  --status-change: #7cc0e4;
+  --signal-flow: var(--brief-accent);
+  --card-bg: #0a1410;
+  --card-border: var(--brief-border);
+  --card-shadow: none;
+  --focus: var(--brief-accent);
+  --button-active-fg: #04140c;
+  --skip-bg: var(--brief-accent);
+  --skip-fg: #04140c;
+  background: var(--brief-bg);
+  font-size: 15px;
+}
+
+@media (prefers-color-scheme: light) {
+  .brief.brief {
+    color-scheme: light;
+    --brief-bg: #f3f5f1;
+    --brief-text: #0e2a25;
+    --brief-muted: #354a43;
+    --brief-soft: #4c5e57;
+    --brief-border: rgba(14, 42, 37, 0.12);
+    --brief-border-strong: rgba(14, 42, 37, 0.3);
+    --brief-lens: rgba(243, 245, 241, 0.9);
+    --brief-accent: #17694a;
+    --brief-accent-soft: rgba(23, 105, 74, 0.08);
+    /* Answer pages style their own bits with the shared tokens. On the light
+       board background slate-500 falls under 4.5:1, so darken it here. */
+    --slate-500: #56636b;
+    --brief-panel-2: #eef2ee;
+    --status-critical: #a44a3a;
+    --status-caution: #8f5b0e;
+    --status-positive: #17694a;
+    --status-change: #1f5f80;
+    --card-bg: #ffffff;
+    --button-active-fg: #ffffff;
+    --skip-fg: #ffffff;
+  }
+
+  /* Answer pages put the bright console green on details summaries that now
+     sit on the light background. Their own dark panels keep it. */
+  .brief.brief details {
+    --console-accent: #17694a;
+  }
+
+  /* Only the daily brief's own eyebrows take the accent in light mode. Older
+     answer pages put eyebrows inside their own dark panels and rely on the
+     inherited text color there. */
+  .brief.brief:not([data-presentation-contract]) .eyebrow {
+    color: inherit;
+  }
+}
+
+.brief.brief .brief-shell {
+  width: min(100% - 2rem, 72rem);
+  padding-bottom: var(--space-10);
+}
+
+.brief.brief .brief-header {
+  padding: 0.7rem 0;
+}
+
+.brief.brief .wordmark {
+  color: var(--brief-accent);
+}
+
+.brief.brief .meta-line,
+.brief.brief .brief-header a {
+  color: var(--brief-soft);
+}
+
+.brief.brief .brief-header a:hover {
+  color: var(--brief-text);
+}
+
+.brief.brief .brief-hero {
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-4);
+  padding: var(--space-5) 0 var(--space-4);
+  align-items: start;
+}
+
+.brief.brief .brief-hero .eyebrow {
+  margin-bottom: 0.3rem;
+}
+
+.brief.brief .brief-hero h1 {
+  max-width: none;
+  font: 650 clamp(1.45rem, 2.4vw, 1.9rem) / 1.18 var(--font-body);
+  letter-spacing: -0.015em;
+  text-wrap: balance;
+}
+
+.brief.brief .brief-dek {
+  max-width: 68ch;
+  margin-top: 0.45rem;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+.brief.brief [data-brief-status-strip],
+.brief.brief .status-strip {
+  grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr));
+  margin: 0;
+  border-color: var(--brief-border);
+  border-radius: 0.55rem;
+}
+
+.brief.brief [data-brief-status-strip] > *,
+.brief.brief .status-strip__item {
+  padding: 0.55rem 0.75rem;
+}
+
+.brief.brief .card {
+  border-radius: 0.6rem;
+}
+
+.brief.brief .brief-grid {
+  gap: var(--space-3);
+}
+
+.brief.brief .brief-section,
+.brief.brief .brief-section:nth-child(even) {
+  padding: 0.95rem 1.1rem 1.05rem;
+}
+
+.brief.brief [data-brief-priority-zone] {
+  gap: var(--space-3);
+  margin-bottom: var(--space-3);
+  border-color: var(--brief-border-strong);
+  box-shadow: inset 3px 0 0 var(--brief-accent);
+}
+
+.brief.brief .eyebrow {
+  margin-bottom: 0.3rem;
+  color: var(--brief-accent);
+  font-size: 0.66rem;
+  letter-spacing: 0.1em;
+}
+
+.brief.brief .brief-section h2 {
+  font: 650 1.02rem / 1.3 var(--font-body);
+  letter-spacing: 0;
+}
+
+.brief.brief .brief-section p {
+  margin-top: var(--space-2);
+  line-height: 1.5;
+}
+
+.brief.brief .lens-bar {
+  margin-bottom: var(--space-4);
+  padding: 0.3rem;
+  border-radius: 0.6rem;
+  background: var(--brief-lens);
+}
+
+.brief.brief .lens-bar .button {
+  min-height: 2.25rem;
+  padding-inline: 0.85rem;
+  border-radius: 0.45rem;
+  color: var(--brief-muted);
+  font-size: 0.82rem;
+}
+
+.brief.brief .lens-bar .button:hover {
+  transform: none;
+  color: var(--brief-text);
+}
+
+.brief.brief .lens-bar .button[aria-pressed="true"] {
+  background: var(--brief-accent);
+  color: var(--button-active-fg);
+}
+
+.brief.brief :is(.brief-agenda, [data-brief-agenda], [data-brief-calendar], .decision-list,
+  [data-brief-decision], .week-timeline, [data-brief-timeline], .horizon-list,
+  [data-brief-horizon], .resurface-list, [data-brief-resurface]) {
+  margin-top: var(--space-3);
+}
+
+.brief.brief [data-brief-agenda] > [data-brief-row],
+.brief.brief [data-brief-calendar] > [data-brief-row],
+.brief.brief [data-brief-decision] > [data-brief-row],
+.brief.brief [data-brief-horizon] > [data-brief-row],
+.brief.brief [data-brief-resurface] > [data-brief-row] {
+  gap: var(--space-3);
+  padding: 0.55rem 0;
+}
+
+.brief.brief [data-brief-timeline] > [data-brief-row] {
+  gap: var(--space-3);
+  padding-block: 0.55rem;
+}
+
+.brief.brief [data-brief-timeline] > [data-brief-row]::before {
+  top: 0.8rem;
+  background: var(--brief-accent);
+}
+
+.brief.brief .judgment {
+  font-size: 0.875rem;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.brief.brief .brief-row__meta {
+  font-size: 0.7rem;
+}
+
+.brief.brief .brief-table-wrap {
+  margin-top: var(--space-3);
+  border-radius: 0.5rem;
+}
+
+.brief.brief :is(.brief-table, table) th,
+.brief.brief :is(.brief-table, table) td {
+  padding: 0.55rem 0.75rem;
+}
+
+.brief.brief :is(.brief-table, table) caption {
+  padding: 0.6rem 0.75rem;
+  background: var(--brief-panel-2);
+}
+
+.brief.brief :is(.brief-table, table) tbody tr:hover > * {
+  background: var(--brief-accent-soft);
+}
+
+.brief.brief div[data-brief-empty] {
+  margin-top: var(--space-3);
+  padding: 0.55rem 0.75rem;
+}
+
+.brief.brief .button:not(.lens-bar .button) {
+  min-height: 2.25rem;
+  padding: 0.45rem 0.9rem;
+  border-color: var(--brief-border-strong);
+  border-radius: 0.45rem;
+  font-size: 0.85rem;
+}
+
+.brief.brief .receipt-details {
+  margin-top: var(--space-6);
+  padding: var(--space-3) 0;
+  color: var(--brief-soft);
+}
+
+.brief.brief .receipt-details pre {
+  background: var(--brief-panel-2);
+  color: var(--brief-muted);
+}
+
+.brief.brief .brief-footer {
+  margin-top: var(--space-6);
+}
+
+@media (max-width: 760px) {
+  .brief.brief .brief-shell {
+    width: min(100% - 1.25rem, 72rem);
+  }
+
+  .brief.brief .brief-hero {
+    gap: var(--space-3);
+    padding: var(--space-4) 0 var(--space-3);
+  }
+
+  .brief.brief .brief-hero h1 {
+    font-size: 1.35rem;
+  }
+
+  .brief.brief .brief-dek {
+    margin-top: 0.35rem;
+    font-size: 0.9rem;
+  }
+
+  .brief.brief .brief-section,
+  .brief.brief .brief-section:nth-child(even) {
+    padding: 0.85rem 0.85rem 0.95rem;
+  }
+
+  .brief.brief .lens-bar {
+    top: var(--space-2);
+  }
+}
+
+@media (max-width: 430px) {
+  .brief.brief .brief-hero {
+    padding-top: var(--space-3);
+  }
+}
+
+  </style>
+  <style>
+    .warn{border-left:4px solid var(--signal-caution)}
+    .go{border-left:4px solid var(--signal-flow)}
+    .lede{font-size:1.08rem;line-height:1.55}
+    .brief-table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%}
+    .brief-table-wrap table{width:100%}
+    .brief-table-wrap th,.brief-table-wrap td{overflow-wrap:anywhere;word-break:normal;vertical-align:top}
+    .brief-shell,main,section{max-width:100%;min-width:0}
+    .meta-line .button{min-height:2.75rem;min-width:2.75rem;
+      display:inline-flex;align-items:center;justify-content:center;padding:.55rem 1.1rem}
+    .receipt-details summary{min-height:2.75rem;display:flex;align-items:center}
+    html,body{max-width:100%;overflow-x:clip}
+    main p,main li,main h1,main h2,main h3,main span,main strong,.brief-dek{overflow-wrap:anywhere}
+    .brief-header a,a.src{display:inline-flex;align-items:center;min-height:1.75rem;padding:.25rem 0}
+    ol.ask li,ul.plain li{margin:.55rem 0}
+    @media (max-width:760px){
+      .stack-table,.stack-table tbody,.stack-table tr,.stack-table th,.stack-table td,.stack-table caption{display:block;width:100%}
+      .stack-table thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+      .stack-table tr{padding:var(--space-3) 0;border-bottom:1px solid var(--bone-200, currentColor)}
+      .stack-table th,.stack-table td{padding:.15rem 0;border:0;text-align:left}
+      .brief-table-wrap .stack-table th,.brief-table-wrap .stack-table td{overflow-wrap:break-word}
+      .proof-stack{display:grid;grid-template-columns:1fr;gap:var(--space-3)}
+      .brief-hero,.proof-stat{max-width:100%;min-width:0}
+    }
+    main,.brief-section,.card{color:var(--pine-950)}
+    @media (prefers-color-scheme: dark){main,.brief-section,.card{color:var(--bone-050)}}
+    @media print{.receipt-details,.meta-line .button,.skip-link{display:none}}
+  </style>
+</head>
+<body class="brief">
+  <a class="skip-link" href="#main">Skip to the summary</a>
+  <div class="brief-shell">
+    <header class="brief-header">
+      <div class="wordmark">Evidence summary</div>
+      <div class="meta-line">
+        <span>Friday 25 December 2026</span>
+      </div>
+    </header>
+
+    <main id="main" tabindex="-1">
+      <section class="brief-hero" aria-labelledby="page-title">
+        <div>
+          <p class="eyebrow">Health · Notes for a dermatology visit</p>
+          <h1 id="page-title">Antifungal washes and creams clear most tinea versicolor. The hard part is that it usually comes back.</h1>
+          <p class="brief-dek">Tinea versicolor, also called pityriasis versicolor, is a patchy skin discolouration caused by overgrowth of a yeast that lives on normal skin. This page sums up published studies found through PubMed, ClinicalTrials.gov and ChEMBL on 25 December 2026. An independent check re-read every source: 39 of 44 findings were confirmed in full and 5 in part, and only the confirmed parts are used here. It is a summary of research, not a diagnosis or a prescription.</p>
+        </div>
+        <div class="proof-stack" aria-label="At a glance">
+          <div class="proof-stat card">
+            <strong>69 to 73%</strong>
+            <span>Cleared one month after ketoconazole 2% shampoo, against 5% with a placebo shampoo</span>
+          </div>
+          <div class="proof-stat card">
+            <strong>1 in 3</strong>
+            <span>Treated patients who stayed clear for a full year in a 12-month follow-up study</span>
+          </div>
+          <div class="proof-stat card">
+            <strong>88% vs 57%</strong>
+            <span>Still clear at six months with a once-a-month preventive pill, against placebo</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="brief-section brief-section--wide" aria-labelledby="works">
+        <h2 id="works">What clears it</h2>
+        <p class="lede">A 2022 review calls treatment applied to the skin "the treatment of choice" because it is safer and cheaper than pills, and says a shampoo is preferred when a large area is involved. <a class="src" href="https://pubmed.ncbi.nlm.nih.gov/36452877/">PMID 36452877</a></p>
+        <div class="brief-table-wrap">
+          <table class="stack-table">
+            <caption>Treatments applied to the skin, with the trial result for each</caption>
+            <thead><tr><th scope="col">Treatment tested</th><th scope="col">What the trial found</th><th scope="col">Source</th></tr></thead>
+            <tbody>
+              <tr>
+                <th scope="row">Ketoconazole 2% shampoo, used once or once a day for three days</th>
+                <td>At day 31, 69% of the one-day group and 73% of the three-day group were cleared, against 5% on placebo shampoo.</td>
+                <td>1998 randomized trial, 312 patients. <a class="src" href="https://pubmed.ncbi.nlm.nih.gov/9843006/">PMID 9843006</a></td>
+              </tr>
+              <tr>
+                <th scope="row">Ketoconazole 2% cream, once a day</th>
+                <td>The yeast was cleared in 84% on the cream, against 10% on placebo cream.</td>
+                <td>1986 randomized trial, 101 patients. <a class="src" href="https://pubmed.ncbi.nlm.nih.gov/3760275/">PMID 3760275</a></td>
+              </tr>
+              <tr>
+                <th scope="row">Selenium sulfide 1.8% shampoo, compared with ketoconazole 2% shampoo</th>
+                <td>The yeast was cleared in 86% on selenium sulfide and 94% on ketoconazole. The difference was not statistically significant.</td>
+                <td>2022 randomized trial. <a class="src" href="https://pubmed.ncbi.nlm.nih.gov/38021181/">PMID 38021181</a></td>
+              </tr>
+              <tr>
+                <th scope="row">Terbinafine 1% solution, twice a day for one week</th>
+                <td>At eight weeks, 81% tested clear of the yeast, against 41% on placebo.</td>
+                <td>1997 randomized trial, 110 people. <a class="src" href="https://pubmed.ncbi.nlm.nih.gov/9154397/">PMID 9154397</a></td>
+              </tr>
+              <tr>
+                <th scope="row">Ciclopirox 1% cream, twice a day for 14 days</th>
+                <td>After two weeks, 49% were cured, against 24% on the cream base alone.</td>
+                <td>1985 randomized trial. <a class="src" href="https://pubmed.ncbi.nlm.nih.gov/2865009/">PMID 2865009</a></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>The same 2022 review lists the drawbacks of selenium sulfide as skin irritation, an unpleasant smell and staining of clothes and bedding.</p>
+
+        <h3>Pills, for widespread, stubborn or frequently returning cases</h3>
+        <ul class="plain">
+          <li><strong>The two regimens a review of 57 trials supports:</strong> itraconazole 200 mg a day for 5 or 7 days, or fluconazole 300 mg once a week for 2 weeks. The same review notes that no pill regimen is formally approved for this condition. <a class="src" href="https://pubmed.ncbi.nlm.nih.gov/24636433/">PMID 24636433</a></li>
+          <li><strong>Terbinafine pills do not work for this,</strong> even though terbinafine on the skin does. <a class="src" href="https://pubmed.ncbi.nlm.nih.gov/29376896/">PMID 29376896</a></li>
+          <li><strong>Ketoconazole pills should no longer be prescribed for this</strong> because of the risk of liver damage. Ketoconazole on the skin is not affected by that warning. <a class="src" href="https://pubmed.ncbi.nlm.nih.gov/25775613/">PMID 25775613</a></li>
+        </ul>
+      </section>
+
+      <section class="brief-section" aria-labelledby="back">
+        <h2 id="back">Why it comes back, and what has been tried to prevent it</h2>
+        <ul class="plain">
+          <li><strong>Coming back is the usual course.</strong> A study followed 102 treated patients for 12 months: 32% had no relapse, 53% had one to four relapses and 15% had more than four. <a class="src" href="https://pubmed.ncbi.nlm.nih.gov/22281901/">PMID 22281901</a></li>
+          <li><strong>The best-tested prevention is a pill.</strong> Itraconazole 200 mg twice in one day, once a month for six months, kept 88% clear of the yeast against 57% on placebo. <a class="src" href="https://pubmed.ncbi.nlm.nih.gov/11790169/">PMID 11790169</a></li>
+          <li><strong>A monthly wash is the usual first suggestion, on thinner evidence.</strong> The 2022 review says ketoconazole 2%, clotrimazole 1% or selenium sulfide 2.5% shampoo left on the whole body for 10 minutes once a month "may lead to decreased relapse rate", and that studies of prevention are scarce. <a class="src" href="https://pubmed.ncbi.nlm.nih.gov/36452877/">PMID 36452877</a></li>
+          <li><strong>Triggers the reviews name:</strong> hot and humid weather, heavy sweating, oily lotions or creams on the skin, oral contraceptives, pregnancy, steroid medicines and diabetes. <a class="src" href="https://pubmed.ncbi.nlm.nih.gov/36452877/">PMID 36452877</a></li>
+          <li><strong>It is described as non-contagious.</strong> The yeast is part of healthy skin, and the condition is overgrowth in a person prone to it. This rests on a review statement, not on a study of spread between people. <a class="src" href="https://pubmed.ncbi.nlm.nih.gov/37895478/">PMID 37895478</a></li>
+        </ul>
+      </section>
+
+      <section class="brief-section" aria-labelledby="colour">
+        <h2 id="colour">Skin colour returns slowly</h2>
+        <div class="card go">
+          <p>The 2022 review says discolouration without scaling "may persist for weeks to months even after completion of successful therapy", and that the scale disappearing is the sign the yeast is gone. Leftover light or dark patches alone do not mean the treatment failed. <a class="src" href="https://pubmed.ncbi.nlm.nih.gov/36452877/">PMID 36452877</a></p>
+        </div>
+      </section>
+
+      <section class="brief-section" aria-labelledby="preg">
+        <h2 id="preg">If pregnancy or breastfeeding applies</h2>
+        <div class="card warn">
+          <ul class="plain">
+            <li>A 2023 review says managing this condition during pregnancy "requires topical treatments", meaning products applied to the skin. <a class="src" href="https://pubmed.ncbi.nlm.nih.gov/37895478/">PMID 37895478</a></li>
+            <li>A 2017 safety review ranks clotrimazole, miconazole and nystatin first, and calls ketoconazole and selenium sulphide "likely safe, but should be employed in limited areas for brief periods". <a class="src" href="https://pubmed.ncbi.nlm.nih.gov/28449377/">PMID 28449377</a></li>
+            <li>A 2021 pooled analysis of nine studies linked fluconazole pills in the first three months of pregnancy to more heart defects in the baby. Other studies disagree on the size of the risk. <a class="src" href="https://pubmed.ncbi.nlm.nih.gov/33383164/">PMID 33383164</a></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="brief-section" aria-labelledby="ask">
+        <h2 id="ask">Questions for the dermatologist</h2>
+        <p>The studies used very different routines, so these are the points worth settling in the room.</p>
+        <ol class="ask">
+          <li>Is this confirmed as tinea versicolor? Would a skin scraping under the microscope help rule out look-alikes such as vitiligo or pityriasis alba?</li>
+          <li>Which product and strength, how long to leave it on, for how many days, and over how much skin? Does the scalp need treating too?</li>
+          <li>Is the strength sold without a prescription enough, or is the 2% prescription strength needed? Nearly all the trials used the stronger products.</li>
+          <li>If it keeps returning, does a once-a-month preventive wash make sense, in which months, and for how long?</li>
+          <li>At what point would pills be considered, and do any current medicines, including birth control, interact with them?</li>
+          <li>How long before the colour evens out, and how is leftover colour told apart from the rash coming back?</li>
+          <li>Does sun help or slow the return of colour, and what sun protection is best meanwhile?</li>
+          <li>Is the plan safe during pregnancy or breastfeeding, if either applies?</li>
+        </ol>
+      </section>
+
+      <section class="brief-section" aria-labelledby="gaps">
+        <h2 id="gaps">What this search could not establish</h2>
+        <ul class="plain">
+          <li><strong>One standard routine.</strong> Trials used ketoconazole shampoo once, for three days, weekly for three weeks and daily for two weeks. None of them settles which is best.</li>
+          <li><strong>Whether the weaker over-the-counter strengths work as well.</strong> The trials cited here used ketoconazole 2% or selenium sulfide 1.8%. This search did not look at weaker strengths.</li>
+          <li><strong>How long full colour return takes.</strong> The sources say only weeks to months.</li>
+          <li><strong>Trial quality is limited.</strong> A review of 93 trials found most skin treatments beat placebo but called the trials poorly reported and possibly low quality. <a class="src" href="https://pubmed.ncbi.nlm.nih.gov/20956647/">PMID 20956647</a></li>
+          <li><strong>Depth of reading.</strong> Most sources were read as abstracts. Full text was read for only a few papers.</li>
+          <li><strong>New treatments.</strong> A ClinicalTrials.gov search under both names of the condition returned 16 records. Five were open, each small and outside the United States, comparing existing treatments or testing a herbal cream.</li>
+        </ul>
+      </section>
+
+    </main>
+
+    <footer class="brief-footer">
+      <span>Summary of published studies, 25 December 2026</span>
+      <span>Not medical advice. Sources are linked beside each finding.</span>
+    </footer>
+  </div>
+</body>
+</html>
