@@ -1,33 +1,3 @@
 {
-  "variants": [
-    {
-      "slug": "senior-program-operations-manager",
-      "version": "1.0.0",
-      "title": "Operations & Continuous Improvement Leader",
-      "label": "Operations & CI",
-      "aliases": []
-    },
-    {
-      "slug": "factory-director-operations-continuous-improvement",
-      "version": "1.0.0",
-      "title": "Manufacturing Operations & Continuous Improvement Leader",
-      "label": "Manufacturing ops",
-      "aliases": []
-    },
-    {
-      "slug": "project-manager-infrastructure-supply-chain-operations",
-      "version": "1.1.0",
-      "title": "Operations Project & Program Delivery Leader",
-      "label": "Project delivery",
-      "aliases": []
-    },
-    {
-      "slug": "director-of-customer-support",
-      "version": "1.0.0",
-      "title": "Training, Standardization & Service Enablement Leader",
-      "label": "Training & enablement",
-      "aliases": []
-    }
-  ],
-  "default": "senior-program-operations-manager"
+  "variants": []
 }
